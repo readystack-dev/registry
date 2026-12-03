@@ -38,7 +38,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1002,
+  "chain_id": 1135,
   "dep_bumps": [
     {
       "module": "github.com/klauspost/compress",
@@ -69,7 +69,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:2198e4c65076e9cb0b3d695219df667c0e3b0072da64ca3c2648aca17dcecaf5",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -100,9 +100,9 @@
     "go_version_required": "1.26.0",
     "ref": "v3.1.2",
     "repo": "https://github.com/distribution/distribution",
-    "source_date_epoch": 1794448328,
+    "source_date_epoch": 1795161223,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.1.2-CE-ubuntu24.04-r9 was cut (2026-11-12T01:52:08Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3220848f15d9, dated 2026-09-24T11:43:29Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v3.1.2-CE-ubuntu24.04-r10 was cut (2026-11-20T07:53:43Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3220848f15d9, dated 2026-09-24T11:43:29Z (source.commit_epoch).",
     "vendor_committed": true
   },
   "version": "v3.1.2"
