@@ -27,7 +27,9 @@
       "build_flags": [
         "-trimpath"
       ],
-      "build_tags": [],
+      "build_tags": [
+        "grpcnotrace"
+      ],
       "cgo_enabled": 0,
       "ldflags": "-s -w -X github.com/distribution/distribution/v3/version.version=@VERSION_BARE@ -X github.com/distribution/distribution/v3/version.revision=@COMMIT@ -X github.com/distribution/distribution/v3/version.mainpkg=github.com/distribution/distribution/v3",
       "main_pkg": "./cmd/registry",
@@ -38,7 +40,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1135,
+  "chain_id": 1423,
   "dep_bumps": [
     {
       "module": "github.com/klauspost/compress",
@@ -94,16 +96,16 @@
   "slug": "registry",
   "source": {
     "builder_image": "golang:1.26.11-bookworm",
-    "commit": "3220848f15d9279c66a41aa0a257469e6aede1e9",
-    "commit_epoch": 1790250209,
+    "commit": "a25b4b887db66da3a0e7d07c7b297a3a6153dadf",
+    "commit_epoch": 1796323079,
     "go_module_root": "github.com/distribution/distribution/v3",
     "go_version_required": "1.26.0",
-    "ref": "v3.1.2",
+    "ref": "v3.1.3",
     "repo": "https://github.com/distribution/distribution",
-    "source_date_epoch": 1795161223,
+    "source_date_epoch": 1796329703,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.1.2-CE-ubuntu24.04-r10 was cut (2026-11-20T07:53:43Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3220848f15d9, dated 2026-09-24T11:43:29Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v3.1.3-CE-ubuntu24.04-r1 was cut (2026-12-03T20:28:23Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a25b4b887db6, dated 2026-12-03T18:37:59Z (source.commit_epoch).",
     "vendor_committed": true
   },
-  "version": "v3.1.2"
+  "version": "v3.1.3"
 }
