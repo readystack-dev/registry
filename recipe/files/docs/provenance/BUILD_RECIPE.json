@@ -1,12 +1,12 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "registry",
-  "image": "readystack/registry:v3.1.3-CE-ubuntu24.04-r1",
+  "image": "readystack/registry:v3.1.3-CE-ubuntu24.04-r2",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/distribution/distribution",
     "ref": "v3.1.3",
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "go_module_root": "github.com/distribution/distribution/v3",
     "go_version_required": "1.26.0",
     "vendor_committed": true,
@@ -14,8 +14,8 @@
     "_vendor_note": "vendor/ is committed (vendor/modules.txt lists 110 modules) and upstream CI validates it (Makefile validate-vendor). vendor_committed keeps it byte-for-byte only while dep_bumps is empty; with the klauspost/compress floor present the renderer runs go mod tidy -e && go mod vendor so the floor actually reaches the build (checked 2026-10-04: the re-vendored modules.txt differs from upstream's only in klauspost/compress v1.18.4 -> v1.18.7). Since 2026-11-07 (r6) the strategy has three floors (klauspost/compress, golang.org/x/net, go-jose/v4); the modules the re-vendored tree changes against upstream's, measured for r6, are listed once in doc_facts.vendor_changes.",
     "_licence_note": "LICENSE at the tag is Apache-2.0. Licence sweep of the 126 LICENSE/COPYING files under vendor/ at v3.1.2: 69 Apache-2.0, 29 BSD, 23 MIT, 2 MPL-2.0 (hashicorp/golang-lru), 1 ISC, 1 Unlicense (miniredis' gopher-json, test-only dependency), 1 CC-BY-SA-4.0 that covers opencontainers/go-digest's DOCUMENTATION only (its code LICENSE is Apache-2.0). No BUSL/SSPL/Elastic/Commons-Clause text anywhere. Distribution has no enterprise edition and no open-core split, so there is nothing to ee_strip.",
     "commit": "a25b4b887db66da3a0e7d07c7b297a3a6153dadf",
-    "source_date_epoch": 1796329703,
-    "source_date_epoch_provenance": "the time release v3.1.3-CE-ubuntu24.04-r1 was cut (2026-12-03T20:28:23Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a25b4b887db6, dated 2026-12-03T18:37:59Z (source.commit_epoch).",
+    "source_date_epoch": 1796793869,
+    "source_date_epoch_provenance": "the time release v3.1.3-CE-ubuntu24.04-r2 was cut (2026-12-09T05:24:29Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a25b4b887db6, dated 2026-12-03T18:37:59Z (source.commit_epoch).",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1796323079
   },
