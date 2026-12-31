@@ -1,4 +1,4 @@
-# Provenance — Distribution Registry (`v3.1.3-CE-ubuntu24.04-r3`)
+# Provenance — Distribution Registry (`v3.1.3-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1797405794` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798104181` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/registry:v3.1.3-CE-ubuntu24.04-r3` — index digest `sha256:a518932c361803f7a7551bfab9824dd935c53ebc895f6d95945e2ab9ad52b865` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:2222ed6ef033c3bdee556354ab9b5dbbf0c65b1476928e06aa2799c1e5e59923` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/registry:v3.1.3-CE-ubuntu24.04-r4` — index digest `sha256:a4a00e3f8882c3251ddf1ae7b99fb75bf14789b33ab8fd41428da4c60d87ed5b` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:4297dab83d69e98ebc97941a3fc380fbb137e88eb8f1054beb41c5c04511553c` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/registry:v3.1.3-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/registry:v3.1.3-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-registry-v3.1.3-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-registry-v3.1.3-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/registry/trail/v3.1.3-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-registry-v3.1.3-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-registry-v3.1.3-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/registry/trail/v3.1.3-CE-ubuntu24.04-r4.
 
